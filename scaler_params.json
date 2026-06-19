@@ -1,0 +1,106 @@
+{
+  "age": {
+    "type": "standard",
+    "mean": 54.549586776859485,
+    "std": 8.978372765440126
+  },
+  "trestbps": {
+    "type": "standard",
+    "mean": 130.95867768595053,
+    "std": 17.586103028786354
+  },
+  "chol": {
+    "type": "standard",
+    "mean": 249.83884297520675,
+    "std": 52.73756619258698
+  },
+  "thalach": {
+    "type": "standard",
+    "mean": 149.9628099173554,
+    "std": 22.63952746138076
+  },
+  "oldpeak": {
+    "type": "standard",
+    "mean": 0.9991735537190085,
+    "std": 1.1206178835595504
+  },
+  "sex": {
+    "type": "minmax",
+    "min": 0.0,
+    "max": 1.0,
+    "raw_values": [
+      0.0,
+      1.0
+    ]
+  },
+  "cp": {
+    "type": "minmax",
+    "min": 1.0,
+    "max": 4.0,
+    "raw_values": [
+      1.0,
+      2.0,
+      3.0,
+      4.0
+    ]
+  },
+  "fbs": {
+    "type": "minmax",
+    "min": 0.0,
+    "max": 1.0,
+    "raw_values": [
+      0.0,
+      1.0
+    ]
+  },
+  "restecg": {
+    "type": "minmax",
+    "min": 0.0,
+    "max": 2.0,
+    "raw_values": [
+      0.0,
+      1.0,
+      2.0
+    ]
+  },
+  "exang": {
+    "type": "minmax",
+    "min": 0.0,
+    "max": 1.0,
+    "raw_values": [
+      0.0,
+      1.0
+    ]
+  },
+  "slope": {
+    "type": "minmax",
+    "min": 1.0,
+    "max": 3.0,
+    "raw_values": [
+      1.0,
+      2.0,
+      3.0
+    ]
+  },
+  "ca": {
+    "type": "minmax",
+    "min": 0.0,
+    "max": 3.0,
+    "raw_values": [
+      0.0,
+      1.0,
+      2.0,
+      3.0
+    ]
+  },
+  "thal": {
+    "type": "minmax",
+    "min": 3.0,
+    "max": 7.0,
+    "raw_values": [
+      3.0,
+      6.0,
+      7.0
+    ]
+  }
+}
